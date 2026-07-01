@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HermesChat" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#075E54</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryVariant">#128C7E</item>
+        <item name="colorSecondary">#25D366</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:colorBackground">#ECE5DD</item>
+        <item name="android:statusBarColor">#00574B</item>
+        <item name="android:navigationBarColor">#00574B</item>
+        <item name="colorControlNormal">#8696A0</item>
+        <item name="colorControlActivated">#128C7E</item>
+    </style>
+</resources>

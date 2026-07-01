@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hermes Chat</string>
+    <string name="chat_title">Hermes Agent</string>
+    <string name="input_hint">Message</string>
+    <string name="tab_chats">CHATS</string>
+    <string name="tab_status">STATUS</string>
+    <string name="tab_calls">APPELS</string>
+    <string name="status_online">en ligne</string>
+    <string name="status_typing">écrit…</string>
+    <string name="status_connecting">connexion…</string>
+    <string name="settings_title">Paramètres</string>
+    <string name="save">Sauvegarder</string>
+    <string name="test">Tester</string>
+    <string name="server_url_label">URL du serveur</string>
+    <string name="api_key_label">Clé API</string>
+    <string name="default_server_url">http://167.86.107.16:8081</string>
+    <string name="default_api_key">hermes-android-secret-key-2026</string>
+</resources>

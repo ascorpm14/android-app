@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- WhatsApp Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/chatToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#075E54"
+        android:minHeight="56dp"
+        android:elevation="2dp"
+        app:contentInsetStart="0dp"
+        app:contentInsetEnd="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+
+            <ImageView
+                android:id="@+id/contactAvatar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="4dp"
+                android:src="@drawable/ic_account_circle"
+                android:scaleType="centerCrop"
+                android:contentDescription="Avatar" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/contactName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hermes Agent"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/contactStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="en ligne"
+                    android:textColor="#25D366"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/cronBtn"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_schedule"
+                android:contentDescription="Cron Jobs"
+                android:padding="6dp"
+                android:scaleType="center"
+                android:tint="#FFFFFF" />
+
+            <ImageButton
+                android:id="@+id/reportsBtn"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_assignment"
+                android:contentDescription="Rapports"
+                android:padding="6dp"
+                android:scaleType="center"
+                android:tint="#FFFFFF" />
+
+            <ImageButton
+                android:id="@+id/settingsBtn"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_more_vert"
+                android:contentDescription="Paramètres"
+                android:padding="6dp"
+                android:scaleType="center"
+                android:tint="#FFFFFF" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Zone des messages -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/messagesList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical"
+        android:clipToPadding="false"
+        android:padding="8dp"
+        android:background="#ECE5DD" />
+
+    <!-- Barre de saisie WhatsApp -->
+    <LinearLayout
+        android:id="@+id/inputBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F0F2F5"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingVertical="6dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:elevation="4dp">
+
+        <ImageButton
+            android:id="@+id/attachBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_attach"
+            android:contentDescription="Joindre"
+            android:padding="8dp"
+            android:scaleType="center" />
+
+        <EditText
+            android:id="@+id/messageInput"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/input_field_bg"
+            android:hint="Message"
+            android:textColorHint="#8696A0"
+            android:textColor="#303030"
+            android:textSize="16sp"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="0dp"
+            android:imeOptions="actionSend"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLines="4"
+            android:gravity="center_vertical" />
+
+        <ImageButton
+            android:id="@+id/emojiBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_emoji"
+            android:contentDescription="Emoji"
+            android:padding="8dp"
+            android:scaleType="center" />
+
+        <ImageButton
+            android:id="@+id/micBtn"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="@drawable/send_button_bg"
+            android:src="@drawable/ic_mic"
+            android:contentDescription="Micro"
+            android:padding="10dp"
+            android:scaleType="center"
+            android:layout_marginStart="4dp" />
+
+        <ImageButton
+            android:id="@+id/sendBtn"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:visibility="gone"
+            android:background="@drawable/send_button_bg"
+            android:src="@drawable/ic_send"
+            android:contentDescription="Envoyer"
+            android:padding="11dp"
+            android:scaleType="center"
+            android:layout_marginStart="4dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

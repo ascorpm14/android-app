@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#075E54"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@AsTech"
+        android:textColor="#25D366"
+        android:textSize="14sp"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Paramètres"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Server info (read-only) -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Serveur"
+        android:textColor="#B0B0B0"
+        android:textSize="11sp"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:id="@+id/serverInfoText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Proxy multi-tenant @AsTech"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Client ID (editable, pre-filled) -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        app:boxStrokeColor="#FFFFFF"
+        app:hintTextColor="#FFFFFF">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/clientIdEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID Client (fourni par As Corp)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0B0B0"
+            android:textSize="14sp"
+            android:inputType="text" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Lock message (hidden unless build-time client_id is set) -->
+    <TextView
+        android:id="@+id/lockMessageText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔒 ID Client verrouillé par le constructeur"
+        android:textColor="#2196F3"
+        android:textSize="12sp"
+        android:visibility="gone"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Serveur URL (read-only display) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔒 Serveur verrouillé"
+        android:textColor="#25D366"
+        android:textSize="11sp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/proxyUrlText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="http://164.132.227.189:8090"
+        android:textColor="#B0B0B0"
+        android:textSize="12sp"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/testButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Tester connexion"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:textColor="#FFFFFF"
+            app:strokeColor="#FFFFFF"
+            android:layout_marginEnd="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Enregistrer"
+            android:backgroundTint="#25D366" />
+
+    </LinearLayout>
+
+</LinearLayout>

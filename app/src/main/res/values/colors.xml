@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="whatsapp_toolbar">#075E54</color>
+    <color name="whatsapp_statusbar">#00574B</color>
+    <color name="whatsapp_fab">#128C7E</color>
+    <color name="whatsapp_green">#25D366</color>
+    <color name="whatsapp_bubble_sent">#DCF8C6</color>
+    <color name="whatsapp_bubble_received">#FFFFFF</color>
+    <color name="whatsapp_chat_bg">#ECE5DD</color>
+    <color name="whatsapp_toolbar_dark">#1F2C33</color>
+    <color name="whatsapp_statusbar_dark">#111B21</color>
+    <color name="whatsapp_chat_bg_dark">#0B141A</color>
+    <color name="whatsapp_bubble_sent_dark">#005C4B</color>
+    <color name="whatsapp_bubble_received_dark">#1F2C33</color>
+    <color name="whatsapp_text_primary_dark">#E9EDEF</color>
+    <color name="whatsapp_text_secondary">#667781</color>
+    <color name="whatsapp_text_secondary_dark">#8696A0</color>
+    <color name="whatsapp_checkmark_blue">#53BDEB</color>
+    <color name="whatsapp_online_green">#25D366</color>
+    <color name="whatsapp_input_bar">#F0F2F5</color>
+    <color name="whatsapp_tab_inactive">#7EB0AD</color>
+    <color name="black_overlay">#80000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
